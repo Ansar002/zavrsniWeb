@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: #1c1f2b; /* Tamna pozadina */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    background-color: #2c2f3a; /* Tamna kutija */
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    width: 360px; /* Malo šira forma */
+    color: white;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 26px;
+    color: #59ff7a;
+    font-weight: bold;
+    letter-spacing: 1px;
+    position: relative;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #59ff7a;
+    margin: 8px auto 0;
+    border-radius: 2px;
+}
+
+p.description {
+    text-align: center;
+    font-size: 13px;
+    margin-bottom: 25px;
+    color: #aaa;
+}
+
+.input {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    color: #ccc;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #1c1f2b;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.buttons input[type="submit"],
+.buttons a button {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    border: none;
+}
+
+input[type="submit"] {
+    background-color: #59ff7a;
+    color: #1c1f2b;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #45d964;
+}
+
+.buttons a button {
+    background-color: transparent;
+    border: 1px solid #aaa;
+    color: #aaa;
+    transition: all 0.3s ease;
+}
+
+.buttons a button:hover {
+    background-color: #333;
+    color: white;
+}
